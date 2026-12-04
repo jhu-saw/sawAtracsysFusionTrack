@@ -1,5 +1,11 @@
 # sawAtracsysFusionTrack
 
+## License
+
+You may use the SAW-authored code under either the [MIT License](LICENSE) or the
+[CISST Software License Agreement](LICENSE-CISST), at your option.
+`LicenseRef-CISST` in source headers refers to `LICENSE-CISST`.
+
 SAW wrapper for Atracsys FusionTrack optical tracker
 
 # Configuration and compilation
